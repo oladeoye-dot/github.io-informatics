@@ -1,11 +1,38 @@
 body {
-  
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background-color: #f5f1e8;
+    color: #24324a;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
 }
 
 .my-work {
-  
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
 }
 
 .work-card {
-  
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #ddd6c8;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(36, 50, 74, 0.08);
+}
+
+h1,
+h2 {
+    color: #176b68;
+}
+
+a {
+    color: #a34f28;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
 }
